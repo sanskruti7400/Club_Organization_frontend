@@ -1,0 +1,86 @@
+.tasks-page {
+  min-height: 100vh;
+  background: #fff8e1; /* soft yellow */
+  padding: 30px 50px;
+  font-family: "Poppins", sans-serif;
+  color: #3e2723;
+}
+
+.tasks-page h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffb300;
+}
+
+.search-bar {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  width: 60%;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid #fdd835;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-bar input:focus {
+  border-color: #fbc02d;
+  box-shadow: 0 0 6px #fdd83566;
+}
+
+.events-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+}
+
+.event-card {
+  background: #fff3e0;
+  border-radius: 12px;
+  width: 280px;
+  box-shadow: 0 6px 16px rgba(255, 152, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(255, 152, 0, 0.3);
+}
+
+.event-header {
+  padding: 15px;
+  background: #ffca28;
+  color: #3e2723;
+}
+
+.event-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.club-name {
+  font-size: 0.85rem;
+  color: #5d4037;
+}
+
+.rounds-list {
+  list-style: none;
+  padding: 12px 20px;
+  background: #fff8e1;
+}
+
+.rounds-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #ffe082;
+  font-size: 0.95rem;
+}
+
+.rounds-list li:last-child {
+  border-bottom: none;
+}

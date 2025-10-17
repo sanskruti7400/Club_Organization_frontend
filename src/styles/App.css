@@ -1,0 +1,18 @@
+.App {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background-color: #fffde7;
+}
+
+.main {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}

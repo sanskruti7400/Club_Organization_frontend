@@ -1,0 +1,77 @@
+.club-detail {
+  padding: 20px;
+}
+
+.club-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.club-logo-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tabs button {
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  background-color: #eee;
+  border-radius: 5px;
+}
+
+.tabs button.active {
+  background-color: #ffd54f;
+}
+
+.events-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.event-card {
+  width: 150px;
+  text-align: center;
+}
+
+.event-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.members-btn {
+  margin-top: 20px;
+  padding: 8px 15px;
+  background-color: #ffca28;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.members-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.member-card {
+  width: 150px;
+  background-color: #fff3e0;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}

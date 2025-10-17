@@ -1,0 +1,65 @@
+.clubs-page {
+  min-height: 100vh;
+  padding: 30px 50px;
+  background: #fff8e1;
+  font-family: "Poppins", sans-serif;
+  color: #3e2723;
+}
+
+.clubs-page h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #ffb300;
+}
+
+.clubs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.club-card {
+  background: #fff3e0;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(255, 152, 0, 0.2);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.club-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(255, 152, 0, 0.3);
+}
+
+.club-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.club-about {
+  font-size: 0.9rem;
+  color: #5d4037;
+  margin-bottom: 12px;
+}
+
+.instagram-btn {
+  padding: 8px 15px;
+  background: #ffb300;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #3e2723;
+  transition: 0.3s;
+}
+
+.instagram-btn:hover {
+  background: #ffca28;
+}

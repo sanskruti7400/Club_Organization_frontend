@@ -1,0 +1,23 @@
+.sidebar {
+  width: 220px;
+  background-color: #fff8e1; /* light yellow */
+  height: 100vh;
+  padding: 20px;
+  box-shadow: 2px 0px 5px rgba(0,0,0,0.1);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 500;
+  border-bottom: 1px solid #ffecb3;
+}
+
+.sidebar li:hover {
+  background-color: #ffe082;
+}
